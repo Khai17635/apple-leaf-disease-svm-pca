@@ -4,7 +4,7 @@ Hệ thống nhận diện và phân loại bệnh trên lá táo dựa trên x�
 
 ---
 
-## 📋 Tổng Quan Dự Án
+## Tổng Quan Dự Án
 
 * **Bộ dữ liệu:** [Apple Leaf Diseases Dataset (Kaggle)](https://www.kaggle.com/datasets/mhantor/apple-leaf-diseases)
 * **Các lớp phân loại:** `Black Rot`, `Cedar Apple Rust`, `Apple Scab`
