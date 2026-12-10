@@ -1,0 +1,18 @@
+# Môi trường ảo Python
+.venv/
+venv/
+env/
+
+# Bộ nhớ đệm Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Bộ dữ liệu ảnh gốc (tải từ Kaggle)
+dataset/
+
+# File hệ thống & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
