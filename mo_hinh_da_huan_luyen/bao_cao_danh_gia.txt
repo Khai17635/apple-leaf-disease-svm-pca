@@ -1,0 +1,28 @@
+============================================================
+BÁO CÁO ĐÁNH GIÁ MÔ HÌNH PHÂN LOẠI BỆNH LÁ TÁO
+============================================================
+
+Thời gian huấn luyện: 2.99 giây
+Siêu tham số tối ưu: {'C': 10, 'gamma': 0.01, 'kernel': 'rbf'}
+
+Accuracy:  0.9271
+Precision: 0.9330
+Recall:    0.9271
+F1-Score:  0.9263
+
+Chi tiết theo lớp:
+              precision    recall  f1-score   support
+
+   black_rot     0.8462    0.9706    0.9041        34
+  cedar_rust     1.0000    1.0000    1.0000        32
+        scab     0.9600    0.8000    0.8727        30
+
+    accuracy                         0.9271        96
+   macro avg     0.9354    0.9235    0.9256        96
+weighted avg     0.9330    0.9271    0.9263        96
+
+
+Ma trận nhầm lẫn:
+[[33  0  1]
+ [ 0 32  0]
+ [ 6  0 24]]
