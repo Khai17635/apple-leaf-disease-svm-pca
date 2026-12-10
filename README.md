@@ -14,15 +14,6 @@ Hệ thống nhận diện và phân loại bệnh trên lá táo dựa trên x�
 * **Giảm chiều dữ liệu:** `StandardScaler` + `PCA` (giữ lại **95%** phương sai)
 * **Mô hình tối ưu:** `SVC(C=10, gamma=0.01, kernel='rbf')`
 
-### Kết quả đánh giá trên tập kiểm tra (Test Set)
-
-| Lớp bệnh (Class) | Precision | Recall | F1-Score | Support |
-| :--- | :---: | :---: | :---: | :---: |
-| **Black Rot** (`black_rot`) | 0.8462 | 0.9706 | 0.9041 | 34 |
-| **Cedar Apple Rust** (`cedar_rust`) | 1.0000 | 1.0000 | 1.0000 | 32 |
-| **Apple Scab** (`scab`) | 0.9600 | 0.8000 | 0.8727 | 30 |
-| **Tổng thể (Accuracy / Weighted Avg)** | **0.9330** | **0.9271** | **0.9263** | **96** |
-
 ---
 
 ## Cấu Trúc Thư Mục
